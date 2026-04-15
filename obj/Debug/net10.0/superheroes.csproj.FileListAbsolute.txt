@@ -12,3 +12,4 @@ C:\Users\alumno\Documents\superheroes\obj\Debug\net10.0\refint\superheroes.dll
 C:\Users\alumno\Documents\superheroes\obj\Debug\net10.0\superheroes.pdb
 C:\Users\alumno\Documents\superheroes\obj\Debug\net10.0\superheroes.genruntimeconfig.cache
 C:\Users\alumno\Documents\superheroes\obj\Debug\net10.0\ref\superheroes.dll
+C:\Users\alumno\Documents\superheroes\obj\Debug\net10.0\superheroes.sourcelink.json
